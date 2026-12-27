@@ -8,11 +8,12 @@
 	<head>
     <title>Portfolio - Siddhanth Jagtap</title>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Portfolio of Siddhanth Jagtap, showcasing projects and expertise in software development with a focus on efficiency and precision." />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/dark.css" />
+    <link rel="stylesheet" href="assets/css/carousel.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
 </head>
 
 	<body class="landing is-preload">
@@ -27,15 +28,16 @@
 							<li>
 								<a href="#main" class="icon solid fa-angle-down">Projects</a>
 								<ul>
+									<li><a href="#clips">Clips for Spotify</a></li>
 									<li><a href="#bearwithme">Bear With Me</a></li>
-									<li><a href="#cleaning">Data Cleaning Project</a></li>
+									<li><a href="#cleaning">Data Cleaning in SQL</a></li>
 									<li><a href="#exploration">Data Exploration in SQL</a></li>
-									<li><a href="#tableau">COVID-19 Dashboard</a></li>
-									<li><a href="#python">Movies Dataset Project</a></li>
+									<li><a href="#tableau">COVID-19 Analysis</a></li>
+									<li><a href="#python">Movie Dataset Analysis</a></li>
 									<li><a href="#api">Nutrition API</a></li>
-									<li><a href="#webdev">HTML-CSS-PHP Project</a></li>
 								</ul>
 							</li>
+							<li><a href="#experience">Experience</a></li>
 							<li><a href="#skills">Skills</a></li>
 							<li><a href="#about-me">About Me</a></li>
 						</ul>
@@ -45,7 +47,8 @@
 			<!-- Banner -->
 				<section id="banner">
 					<h2>Siddhanth Jagtap</h2>
-					<p>Driven by a pursuit of efficiency and precision in every project.</p>
+					<p>Software Engineer &middot; MS Computer Science, Vanderbilt University<br />
+						Full-stack applications, REST APIs and microservices.</p>
 					<ul class="actions special">
 						<li><a href="https://github.com/youknowwho-sid" class="button primary" target="_blank">
 							<i class="fab fa-github"></i> GitHub
@@ -58,129 +61,107 @@
 
 			<!-- Main -->
 				<section id="main" class="container">
-					<div class="row">
-						<div class="col-12">
+					<div class="carousel" role="region" aria-roledescription="carousel" aria-label="Projects">
+						<div class="carousel-track" tabindex="0">
+							<article id="clips" class="slide box special">
+								<span class="icon solid major fa-music accent4"></span>
+								<h3>Clips for Spotify</h3>
+								<p>Loops custom sections of Spotify tracks. Uses Spotify Web API OAuth (PKCE) with real-time current-track detection and playback sync, and an interactive timeline for setting clip start and end points. Includes keyboard shortcuts, saved clips and Spotify rate-limit handling. Built with React, TypeScript and Vite.</p>
+							</article>
 
-							<section id="bearwithme" class="box special" style="text-align:left;">
+							<article id="bearwithme" class="slide box special">
 								<span class="icon solid major fa-microphone-alt accent4"></span>
 								<h3>Bear With Me (OBS Overlay)</h3>
-								<p>Integrated Vosk offline speech recognition to detect custom voice commands with low latency, enabling
-									local audio processing without external APIs while preserving user privacy. Engineered a Node.js event
-									server to stream real-time events from the speech recognition pipeline to a browser-based overlay, with
-									configurable positioning across OBS scenes and automated local setup using batch scripts.
-								</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/youknowwho-sid/bear-with-me" class="button alt" target="_blank">
-										View Project
-									</a></li>
-								</ul>
-							</section>
+								<p>Vosk offline speech recognition detects custom voice commands with low latency, keeping audio local and private. A Node.js event server streams events from the recognition pipeline to a browser overlay with configurable positioning across OBS scenes, plus batch scripts for automated setup.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/bear-with-me" target="_blank" class="button alt">View Project</a>
+								</div>
+							</article>
 
-						</div>
-					</div>
-					<section class="box special features">
-						<div class="features-row">
-							<section id="cleaning">
+							<article id="api" class="slide box special">
+								<span class="icon solid major fa-utensils accent4"></span>
+								<h3>Nutrition API</h3>
+								<p>A RESTful Nutrition API built with Java and Spring Boot. Search food items and retrieve calories, proteins, carbs and fats from a database, following REST principles with effective data management.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/NutritionAPI" target="_blank" class="button alt">View Project</a>
+								</div>
+							</article>
+
+							<article id="cleaning" class="slide box special">
 								<span class="icon solid major fa-broom accent5"></span>
 								<h3>Data Cleaning in SQL</h3>
-								<p>This project demonstrates SQL-based data cleaning on a housing dataset, covering essential techniques 
-									such as date standardization, address completion, and parsing, breaking out address components, 
-									standardizing categorical values, and removing duplicates. Additionally, it optimizes data structure 
-									by removing unnecessary columns, improving both the dataset’s integrity and usability for analysis.
-								</p>
-								<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Housing-Data-Cleaning.sql" target="_blank" class="button">
-									View Project
-								</a>
-							</section>
-							<section id="exploration">
+								<p>SQL-based cleaning of a housing dataset: standardizing dates, completing and parsing addresses, standardizing categorical values, removing duplicates and dropping unused columns to improve integrity and usability for analysis.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Housing-Data-Cleaning.sql" target="_blank" class="button alt">View Project</a>
+								</div>
+							</article>
+
+							<article id="exploration" class="slide box special">
 								<span class="icon solid major fa-search accent5"></span>
 								<h3>Data Exploration in SQL</h3>
-								<p>This project analyzes COVID-19 data using SQL, focusing on infection, death, and vaccination rates worldwide. 
-									It combines datasets to calculate mortality and infection rates, tracks global trends, and visualizes 
-									vaccination progress as a percentage of each population. This work showcases SQL’s power in handling public 
-									health data for impactful insights and reporting.
-								</p>
-								<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Covid-Portfolio.sql" target="_blank" class="button">
-									View Project
-								</a>
-							</section>
-						</div>
-						<div class="features-row">
-							<section id="tableau">
+								<p>Analyzes global COVID-19 infection, death and vaccination data in SQL. Joins datasets to calculate mortality and infection rates, track trends, and show vaccination progress as a share of each population.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Covid-Portfolio.sql" target="_blank" class="button alt">View Project</a>
+								</div>
+							</article>
+
+							<article id="tableau" class="slide box special">
 								<span class="icon solid major fa-chart-area accent5"></span>
-								<h3>COVID-19 Data Analysis with SQL and Tableau</h3>
-								<p>Conducted comprehensive data analysis on global COVID-19 statistics, including cases, deaths, and 
-									vaccination rates. Cleaned and transformed data in SQL to calculate metrics like infection rates, 
-									death percentages, and vaccination coverage by location, enabling insightful visualizations in Tableau.
-								</p>
-								<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Tableau-Queries.sql" target="_blank" class="button">
-									View Project
-								</a> 
-								<a href="https://public.tableau.com/app/profile/tom.riddle6665/vizzes" target="_blank" class="button">
-									Tableau Page
-								</a>
-							</section>
-							<section id="python">
+								<h3>COVID-19 Analysis: SQL and Tableau</h3>
+								<p>Cleaned and transformed global COVID-19 statistics in SQL to calculate infection rates, death percentages and vaccination coverage by location, then built visualizations in Tableau.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/Tableau-Queries.sql" target="_blank" class="button alt">View Project</a>
+									<a href="https://public.tableau.com/app/profile/tom.riddle6665/vizzes" target="_blank" class="button alt">Tableau Page</a>
+								</div>
+							</article>
+
+							<article id="python" class="slide box special">
 								<span class="icon solid major fa-video accent5"></span>
 								<h3>Movie Dataset Analysis with Python</h3>
-								<p>This project explores a movie dataset to uncover trends in budgets, earnings, and release years. 
-									Using Python, the analysis includes data cleaning, statistical evaluations, and visualizations, 
-									providing insights into financial performance and release patterns in the film industry. The 
-									project offers a detailed look into factors influencing a movie's success and is a great example 
-									of data handling and analysis skills.
-								</p>
-								<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/MoviesSet.ipynb" target="_blank" class="button">
-									View Project
-								</a>
-							</section>
-						</div>
-					</section>
-
-					<div class="row">
-						<div class="col-6 col-12-narrower">
-
-							<section id="api" class="box special">
-								<span class="image featured"><img src="images/pic02.jpg" alt="" /></span>
-								<h3>Nutrition API Project</h3>
-								<p>This project involves the development of a Nutrition API that provides detailed nutritional 
-									information about various food items. Using a combination of Java and Spring Boot, the API 
-									efficiently retrieves data from a database, enabling users to search for food items and obtain 
-									vital nutrition facts, such as calories, proteins, carbs, and fats. This application is designed 
-									to assist users in managing their dietary choices and promoting healthier eating habits. The 
-									project emphasizes RESTful principles and utilizes effective database management techniques to 
-									ensure seamless data retrieval and accuracy.
-								</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/youknowwho-sid/NutritionAPI" class="button alt">
-										View Project
-									</a></li>
-								</ul>
-							</section>
+								<p>Explores a movie dataset to find trends in budgets, earnings and release years, with data cleaning, statistical analysis and visualizations of financial performance in the film industry.</p>
+								<div class="slide-actions">
+									<a href="https://github.com/youknowwho-sid/PortfolioProjects/blob/main/MoviesSet.ipynb" target="_blank" class="button alt">View Project</a>
+								</div>
+							</article>
 
 						</div>
-						<div class="col-6 col-12-narrower">
-
-							<section id="webdev" class="box special">
-								<span class="image featured"><img src="images/pic03.jpg" alt="" /></span>
-								<h3>HTML, CSS, and PHP Web Development Project</h3>
-								<p>This project showcases my foundational skills in web development, utilizing HTML, CSS, and PHP to 
-									create a dynamic and interactive website. It features user authentication, dynamic content 
-									generation, and seamless interaction with a MySQL database. The responsive design ensures 
-									compatibility across devices, while best practices in security and data validation are emphasized 
-									throughout. This project represents my commitment to mastering full-stack development and delivering 
-									an engaging user experience.
-								</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/youknowwho-sid/HTML-CSS-PHP" class="button alt">
-										View Project
-									</a></li>
-								</ul>
-							</section>
-							
+						<div class="carousel-controls">
+							<button type="button" class="carousel-btn" data-dir="-1" aria-label="Previous project">&#8249;</button>
+							<div class="carousel-dots"></div>
+							<button type="button" class="carousel-btn" data-dir="1" aria-label="Next project">&#8250;</button>
 						</div>
 					</div>
-
 				</section>
+
+				<div class="container">
+					<div class="row equal-boxes">
+						<div class="col-7 col-12-narrower">
+							<section id="experience" class="box special" style="text-align:left;">
+								<header class="major" style="text-align:center;">
+									<h2>Experience</h2>
+								</header>
+								<p><strong>Software Engineering Intern, Vanderbilt Health</strong> <small>(Jun&ndash;Dec 2026)</small><br />
+									Built ATLAS, an internal API testing and monitoring platform (Java, Spring Boot, Angular, Oracle) with OAuth2 SSO and Azure DevOps CI/CD.</p>
+								<p><strong>Software Development Intern, Hindustan Petroleum</strong> <small>(Jan&ndash;Jun 2025)</small><br />
+									Built internal reporting and compliance web apps with Java, Spring Boot and PostgreSQL.</p>
+								<p><strong>Software Testing Intern, Bajaj Finserv Direct</strong> <small>(Jun&ndash;Aug 2024)</small><br />
+									Tested a production web app and Spring Boot microservice integrations.</p>
+							</section>
+						</div>
+						<div class="col-5 col-12-narrower">
+							<section id="education" class="box special" style="text-align:left;">
+								<header class="major" style="text-align:center;">
+									<h2>Education</h2>
+								</header>
+								<p><strong>M.S. Computer Science</strong><br />
+									Vanderbilt University <small>(Aug 2025&ndash;May 2027)</small><br />
+									GPA 3.828/4.000</p>
+								<p><strong>B.Tech Computer Science</strong><br />
+									Vellore Institute of Technology, Amaravati <small>(Aug 2021&ndash;Jul 2025)</small></p>
+							</section>
+						</div>
+					</div>
+				</div>
 
 				<section id="skills" class="box special" style="max-width: 70%; margin: 2em auto; text-align:left;">
 					<header class="major" style="text-align:center;">
@@ -193,7 +174,7 @@
 						</div>
 						<div class="col-4 col-6-medium col-12-small">
 							<h4>Frameworks & Libraries</h4>
-							<p>Spring Boot, Spring Data JPA, React.js, Angular, Flask, TensorFlow, NumPy, Pandas</p>
+							<p>Spring Boot, Spring Data JPA, React.js, Angular, Flask, TensorFlow, NumPy, Pandas, SLF4J, JUnit</p>
 						</div>
 						<div class="col-4 col-6-medium col-12-small">
 							<h4>Databases</h4>
@@ -201,11 +182,15 @@
 						</div>
 						<div class="col-4 col-6-medium col-12-small">
 							<h4>Developer Tools & Platforms</h4>
-							<p>Git, Maven, Postman, Bruno, Claude Code, Linux, Tableau, Azure DevOps</p>
+							<p>Git, Maven, Postman, Bruno, Claude Code, Linux, Tableau, Azure DevOps CI/CD, Liquibase, VS Code, IntelliJ, Eclipse</p>
 						</div>
 						<div class="col-4 col-6-medium col-12-small">
 							<h4>Concepts</h4>
 							<p>REST APIs, Microservices, Full-Stack Development, OOP, Agile/Scrum, Asynchronous Programming, Component-Based Architecture</p>
+						</div>
+						<div class="col-4 col-6-medium col-12-small">
+							<h4>Outside of Work</h4>
+							<p>Video gaming, reading, and taking things apart to rebuild them</p>
 						</div>
 					</div>
 				</section>
@@ -218,9 +203,8 @@
 						<p>Hi, I'm Siddhanth Jagtap, a Software Engineer with a passion for building full-stack applications,
 							REST APIs, and microservices using Java, Spring Boot, Angular, Python, and SQL. </p>
 							<p>
-							I'm currently a Software Engineering Intern at Vanderbilt Health, where I'm building ATLAS, an internal API testing
-							and monitoring platform, while pursuing a Master of Science in Computer Science at Vanderbilt
-							University. 
+							I'm pursuing a Master of Science in Computer Science at Vanderbilt University (graduating May 2027), and recently
+							built ATLAS, an internal API testing and monitoring platform, as a Software Engineering Intern at Vanderbilt Health.
 							I strive to develop solutions that make a positive impact on people's lives.
 							Explore my experience and projects above, and feel free to reach out if you'd like to connect or collaborate!
 							Check out my Research on AI - Driven Food Recognition and Pose Estimation here:
@@ -237,10 +221,10 @@
 					<ul class="icons">
 						<li><a href="https://github.com/youknowwho-sid" class="icon brands fa-github" target="_blank"><span class="label">Github</span></a></li>
 						<li><a href="mailto:sid.jagtap2003@gmail.com" class="icon brands fa-google" target="_blank"><span class="label">Email</span></a></li>
-						<li><a href="https://linkedin.com/siddhanth-jagtap/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+						<li><a href="https://www.linkedin.com/in/siddhanth-jagtap/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
 					</ul>
 					<ul class="copyright">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+						<li>&copy; 2026 Siddhanth Jagtap. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
 					</ul>
 				</footer>
 
@@ -254,6 +238,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/carousel.js"></script>
 
 	</body>
 </html>
